@@ -87,6 +87,8 @@
 
 > [Универсальные детали интерьера](CustomPartsUniversalInterior_RU.md)
 
+> [Одежда и персонажи для пилота](CustomPartsPilot_RU.md)
+
 
 ## Сборка паков
 

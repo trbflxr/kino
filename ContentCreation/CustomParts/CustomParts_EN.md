@@ -86,6 +86,8 @@ You can now start creating custom parts.
 
 > [Universal interior parts](CustomPartsUniversalInterior_EN.md)
 
+> [Pilot clothing and characters](CustomPartsPilot_EN.md)
+
 ## Building Packs
 
 Once you have finished creating the pack and filling out its metadata, you can proceed with building it.

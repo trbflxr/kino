@@ -89,6 +89,7 @@ The Kino garage system expects the following system objects to be present:
 * [ToggleGroups](#object-groups-togglegroups) – _Optional_ object containing groups of objects that the user can toggle in-game.
 * [LightGroups](#light-groups-lightgroups) – _Optional_ object with groups of light sources that can be configured in-game.
 * [PodiumCars](#podium-cars-podiumcars) – _Optional_ object with spawn points for "podium" cars.
+* [PilotStandPoint](#pilot-customization-point-pilotstandpoint) – _Optional_ object that sets where the pilot stands in the customization menu.
 
 > [!NOTE]  
 > To make the _Kino reflection controller_ work, add a `Reflection Probe` to the scene and configure its coverage area.
@@ -195,6 +196,17 @@ Spawn points must be added directly into the `PodiumCars` object by creating emp
 > Make sure there is a collider under each spawn point, otherwise the car will fall through the ground. You can create this collider similarly to how it's done for [spawn point colliders](#spawn-point-colliders).
 >
 > If all your points are on the same level, you can create one large `Plane` instead of adding an individual collider for each point.
+
+### Pilot customization point (PilotStandPoint)
+
+The `PilotStandPoint` object is optional and sets the place where the pilot stands in the pilot customization menu.
+
+To add the point, click `GameObject -> Kino -> Garage -> Pilot customization point`. The `PilotStandPoint` object will appear inside `Kino.System`, at the position of the `Spawn` point if it already exists.
+
+Place the point at floor level in an open and well-lit area. The pilot will face along the `Z` axis of this object.
+
+> [!NOTE]  
+> If there is no point, the pilot will appear at the car spawn point, and the player will be asked to move it manually. The player can also change the position of the pilot if the point exists.
 
 ## Garage Build
 

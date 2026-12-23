@@ -9,6 +9,8 @@ The custom parts system expands CarX car customization.
 
 KNPP allows you to upload not only parts for existing categories in the game, but also adds new ones, such as chassis, interior, brakes, etc.
 
+KNPP can also be used to add [pilot clothing and characters](CustomParts/CustomPartsPilot_EN.md).
+
 > [Custom Parts](CustomParts/CustomParts_EN.md)
 
 ---
